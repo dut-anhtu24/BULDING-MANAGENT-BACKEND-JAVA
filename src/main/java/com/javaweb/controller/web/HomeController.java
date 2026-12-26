@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestMethod;
 import org.springframework.web.servlet.ModelAndView;
 
-import com.javaweb.model.BuildingSearchRequest;
+import com.javaweb.model.request.BuildingSearchRequest;
 import com.javaweb.utils.DistrictCode;
 
 @Controller(value = "homeControllerOfWeb")

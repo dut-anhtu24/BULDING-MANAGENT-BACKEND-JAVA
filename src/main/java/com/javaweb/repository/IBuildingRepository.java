@@ -6,7 +6,7 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 import com.javaweb.builder.BuildingSearchBuilder;
 import com.javaweb.repository.custom.IBuildingRepositoryCustom;
-import com.javaweb.repository.entity.BuildingEntity;
+import com.javaweb.entity.BuildingEntity;
 
 //public interface IBuildingRepository extends JpaRepository<BuildingEntity, Long>, IBuildingRepositoryCustom {
 public interface IBuildingRepository {

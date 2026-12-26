@@ -8,9 +8,9 @@ import org.modelmapper.ModelMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 
-import com.javaweb.model.BuildingSearchResponse;
-import com.javaweb.repository.entity.BuildingEntity;
-import com.javaweb.repository.entity.RentAreaEntity;
+import com.javaweb.model.response.BuildingSearchResponse;
+import com.javaweb.entity.BuildingEntity;
+import com.javaweb.entity.RentAreaEntity;
 
 @Component
 public class BuildingDTOConverter {
